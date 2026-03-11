@@ -1,13 +1,19 @@
-import type { Route } from "./+types/home";
-import { Welcome } from "../welcome/welcome";
+import { BackgroundPreviewCard } from "~/components/organisms/background-preview-card";
 
-export function meta({}: Route.MetaArgs) {
+export function meta() {
   return [
-    { title: "New React Router App" },
-    { name: "description", content: "Welcome to React Router!" },
+    { title: "Sidebar | React + TS + shadcn" },
+    {
+      name: "description",
+      content: "React Router app with Tailwind, shadcn/ui and Zustand",
+    },
   ];
 }
 
 export default function Home() {
-  return <Welcome />;
+  return (
+    <main className="flex min-h-screen items-center justify-center bg-white">
+      <BackgroundPreviewCard />
+    </main>
+  );
 }
